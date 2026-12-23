@@ -1,0 +1,54 @@
+<section id="how" class="h-sec" aria-labelledby="how-h" #section [class.is-pinned]="live()">
+  
+  <div class="h-stg" >
+    <div class="s-wrap how-it-works-inline-1">
+      <div class="hjs">
+        <div>
+          <span class="s-lbl how-it-works-inline-2"><i></i>How it works</span>
+          <h2 id="how-h" class="s-h2 how-it-works-inline-3">From “hi” to <em>apply,</em> <span class="lt">in one WhatsApp chat.</span></h2>
+          <ol class="sl">
+            @for (s of steps(); track $index) {
+              <li class="si" [class.done]="s.done" [class.cur]="s.current" [class.todo]="!s.done && !s.current" [attr.aria-current]="s.current ? 'step' : 'false'">
+                <span class="n">{{s.num}}<i class="ck"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></i></span>
+                <span><h3>{{s.t}}</h3><p>{{s.d}}</p></span>
+              </li>
+            }
+          </ol>
+        </div>
+        <div class="hphone" [style.zoom]="zoom()"><div class="at-w how-it-works-inline-4"><span class="at s-rv"><span class="at-n"><svg width="16" height="13" aria-hidden="true"><use href="#s-aara"></use></svg>Aara</span><span class="at-d" aria-hidden="true"><i></i><i></i><i></i></span><span class="at-t how-it-works-inline-5">Our real chat. Scroll and watch it play.</span></span></div><div class="ip how-it-works-inline-6" role="img" [attr.aria-label]="chatLabel()"><i class="ip-btn a"></i><i class="ip-btn b"></i><i class="ip-btn c"></i><i class="ip-btn d"></i><div class="ip-bez"><div class="ip-scr"><div class="wa">
+          <div class="wh"><div class="sbar"><span>9:41</span><span class="sic"><svg width="18" height="11" viewBox="0 0 18 11" aria-hidden="true"><rect x="0" y="7" width="3" height="4" rx="1" fill="currentColor"></rect><rect x="5" y="5" width="3" height="6" rx="1" fill="currentColor"></rect><rect x="10" y="2.5" width="3" height="8.5" rx="1" fill="currentColor"></rect><rect x="15" y="0" width="3" height="11" rx="1" fill="currentColor"></rect></svg><svg width="26" height="12" viewBox="0 0 26 12" aria-hidden="true"><rect x=".5" y=".5" width="22" height="11" rx="3.5" fill="none" stroke="currentColor" opacity=".4"></rect><rect x="2" y="2" width="19" height="8" rx="2" fill="currentColor"></rect></svg></span></div>
+            <div class="whr"><span class="back"><svg width="10" height="17" viewBox="0 0 10 17" aria-hidden="true"><path d="M8.5 1.5 2 8.5l6.5 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><b>3</b></span><span class="how-it-works-inline-7"><svg width="23" height="18" aria-hidden="true"><use href="#s-aara"></use></svg></span><span class="how-it-works-inline-8"><b>Aara · JobScout</b><small>online</small></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6.5" width="13" height="11" rx="2.5"></rect><path d="m15.5 11 6-3.5v9l-6-3.5"></path></svg></div></div>
+          <div class="wb">
+            @if (visible(0)) {<span class="day">Today</span><span class="meta-y">This business uses a secure service from Meta to manage this chat.</span>}
+            @if (visible(1)) {<div class="wi m">Hi! I’m Aara, JobScout’s WhatsApp assistant. Looking for a job or an internship?<span class="wt">9:01</span></div>}
+            @if (visible(2)) {<span class="wbtn m">Job</span><span class="wbtn m how-it-works-inline-9">Internship</span>}
+            @if (visible(3)) {<div class="wo m">Job<span class="wt">9:01<svg width="16" height="11" aria-hidden="true"><use href="#s-tick"></use></svg></span></div>}
+            @if (visible(4)) {<div class="wi m">Great. Set up your profile in 6 quick steps: skills, roles you want, work mode. A resume is optional.<span class="wt">9:01</span></div>}
+            @if (visible(5)) {<span class="wbtn m">Create Profile</span>}
+            @if (visible(6)) {<div class="wo m">Done, profile saved<span class="wt">9:04<svg width="16" height="11" aria-hidden="true"><use href="#s-tick"></use></svg></span></div>}
+            @if (visible(7)) {<div class="wi m">Thanks, Ananya. I’ll send jobs that match your profile right here.<span class="wt">9:04</span></div>}
+            @if (visible(8)) {<div class="wi m how-it-works-inline-10"><div class="wjob"><b>Business Analyst</b><span>Swiggy · Bengaluru · Full-time</span><span class="jd">Job details: 10 credits</span></div><span class="wt">9:05</span></div>}
+            @if (visible(9)) {<span class="wbtn m">View job</span>}
+            @if (visible(10)) {<div class="wo m">View job<span class="wt">9:06<svg width="16" height="11" aria-hidden="true"><use href="#s-tick"></use></svg></span></div>}
+            @if (visible(11)) {<div class="wi m">10 credits used for this job’s details. Balance: 90 credits.<span class="wt">9:06</span></div>}
+            @if (visible(12)) {<div class="wi m how-it-works-inline-11"><div class="wjob"><div class="jtop"><b>Business Analyst · Swiggy</b><span class="chip">94% match</span></div><div class="wch"><span>Bengaluru</span><span>Hybrid</span><span>0–2 yrs</span></div></div><p class="wfit">Your SQL, Excel and project work match what they ask for. Tableau is listed as nice to have.</p><span class="wt">9:06</span></div>}
+            @if (visible(13)) {<span class="wbtn m">Apply Now</span><span class="wbtn m how-it-works-inline-12">More options</span>}
+            @if (visible(14)) {<div class="wo m">Apply Now<span class="wt">9:06<svg width="16" height="11" aria-hidden="true"><use href="#s-tick"></use></svg></span></div>}
+            @if (visible(15)) {<div class="wi m how-it-works-inline-13"><div class="wjob wlink"><span class="lk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></span><span><b>Apply on Swiggy Careers</b><span>careers.swiggy.com</span></span></div><p class="wfit">This opens Swiggy’s own application page.</p><span class="wt">9:06</span></div>}
+            @if (typing()) {<span class="typ" aria-label="Aara is typing"><i></i><i></i><i></i></span>}
+          </div>
+          <div class="wf"><span class="plus">+</span><span class="field">Message</span></div>
+        </div><span class="ip-isl"></span></div></div></div></div>
+        <div class="h-side">
+          <div class="tk tk-r" aria-hidden="true">
+            <div class="tk-pill"><i class="tk-bar"><i [style.width.%]="tracker().fill"></i></i><span class="tk-n on how-it-works-inline-14" [class.cur]="tracker().step === 0 && !tracker().done"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8.5 19z"></path><path d="M9 11h.01M12 11h.01M15 11h.01"></path></svg></span><span class="tk-n how-it-works-inline-19" [class.on]="tracker().step >= 1" [class.cur]="tracker().step === 1 && !tracker().done"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2.5"></rect><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18"></path></svg></span><span class="tk-n how-it-works-inline-20" [class.on]="tracker().step >= 2" [class.cur]="tracker().step === 2 && !tracker().done"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9"></path><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></span></div>
+            <div class="tk-lab"><span class="how-it-works-inline-15">Say hi</span><span class="how-it-works-inline-16">Get matches</span><span class="how-it-works-inline-17">Apply</span></div>
+          </div>
+          <p class="tk-cap">{{ tracker().label }} · {{ tracker().title }}</p>
+          @if (showHint()) {<p class="phint"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"></path></svg>Keep scrolling, the chat plays along.</p>}
+          <a href="https://whatsappflowapi.aszapp.in/go/web" target="_blank" rel="noopener noreferrer" class="s-btn s-dark s-tryit how-it-works-inline-18"><svg width="20" height="20" aria-hidden="true"><use href="#s-wa"></use></svg>Try it yourself</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

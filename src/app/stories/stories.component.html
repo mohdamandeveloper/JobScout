@@ -1,0 +1,20 @@
+<section id="stories" class="s-sec stories-inline-1" aria-labelledby="st-h">
+  <div class="s-wrap s-ctr">
+    <span class="s-lbl s-rv"><i></i>Stories</span>
+    <h2 id="st-h" class="s-h2 s-rv stories-inline-2">One week with Aara. <span class="lt">Here’s</span> <em>the tea.</em></h2>
+    <figure class="st-feat s-rv stories-inline-3">
+      <div class="at-w m stories-inline-4"><span class="at s-rv"><span class="at-n"><svg width="16" height="13" aria-hidden="true"><use href="#s-aara"></use></svg>Aara</span><span class="at-d" aria-hidden="true"><i></i><i></i><i></i></span><span class="at-t stories-inline-5">Don't just take my word for it.</span></span></div>
+      <blockquote>“I used to check four job apps before my 9am lecture. Now it’s one WhatsApp chat and three roles actually worth reading.”</blockquote>
+      <figcaption class="stories-inline-6">
+        <div class="stories-inline-7"><span class="stories-inline-8">R</span><span><b class="stories-inline-9">Riya Sharma</b><span class="stories-inline-10">Final-year B.Com, Pune</span></span></div>
+        
+      </figcaption>
+    </figure>
+  </div>
+  <div class="st-row st-belt"><div class="st-trk">@for (q of st1; track $index) {
+    <figure class="st-c stories-inline-11"><p>“{{q.t}}”</p><figcaption class="st-who"><span class="st-av" [style.background]="q.bg">{{q.i}}</span><span><b>{{q.n}}</b><small>{{q.r}}</small></span></figcaption></figure>
+  }</div></div>
+  <div class="st-row st-belt"><div class="st-trk rev">@for (q of st2; track $index) {
+    <figure class="st-c stories-inline-12"><p>“{{q.t}}”</p><figcaption class="st-who"><span class="st-av" [style.background]="q.bg">{{q.i}}</span><span><b>{{q.n}}</b><small>{{q.r}}</small></span></figcaption></figure>
+  }</div></div>
+</section>
